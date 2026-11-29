@@ -1,3 +1,9 @@
+## 1. Core Architectural Pillars (Physical AI & Non-von Neumann Computing)
+## 2. 500MHz Pipelined QuPUF & 16D Sedenion FeRAM Engine
+## 3. Zero-TOCTOU Hardware Boot Guard & Live FPGA Benchmark
+## 4. C@I_Press Micro-Economic Wallet & Planetary Xcise Protocol
+## 5. Quickstart: RTL Simulation (Icarus Verilog) & Vivado v2026.1 Batch Flow
+
 【ランサムウエアに対抗出来る世界で唯一のテクノロジー】
 なぜ政府クラウドも最新PCも「起動前の攻撃（ブートキット）」を防げないのか？ ――フォン・ノイマン型アーキテクチャの限界と、1ナノ秒の物理層防衛「QPU-ARK」の回答
 
