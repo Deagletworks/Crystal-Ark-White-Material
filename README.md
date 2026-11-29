@@ -1341,3 +1341,166 @@ Powered by Deagletworks QPU Architecture.Authorized by Dr. Catherine Deaglan & t
 ![聖リングのイメージ](1787966672-40SWFyPnEO63iRhaplzfBZJK.webp)
 ![人類セキュア・クラウド基盤資産へのクリスタル・アリア](Crystal-Ark10.pdf)
 Crystal-Ark10.pdf
+
+
+# Revised Phased R&D Roadmap: RC-01 through RC-06 (Bilingual / 日英対訳)
+
+> **Scope & Grounding / 位置づけと技術的基盤:**  
+> This roadmap refines the **Crystal-Ark / C@I_Press** R&D program into **six research classifications (RC-01 through RC-06)** anchored in the concrete hardware architectures, RTL verification baselines, and physical models established across the filed patents (`PAT1`–`PAT5`, `QPU6-ARK`, `QPU7`, `QPU8-ARX`, `QPU9-ARX-C@I_Press`, and `QPU10-ARX500`).  
+> 本ロードマップは、**Crystal-Ark / C@I_Press** 研究体系を、既出願特許群（`PAT1`〜`PAT5`、`QPU6-ARK`、`QPU7`、`QPU8-ARX`、`QPU9-ARX-C@I_Press`、`QPU10-ARX500`）で示された具体的なハードウェア構成、RTL検証ベースライン、および物理モデルに立脚した**6つの研究領域（RC-01〜RC-06）**へと全世界の関連研究開発状況を俯瞰・採用検証・最適統合実体化し、進化・適切適応・収斂・デバイス＆システム実現化するものです。
+
+---
+
+## Research Classifications Overview / 研究領域（RC-01〜RC-06）の概要
+
+| Code / コード | Research Classification (EN) | 研究領域名（JA） | Core Patent Anchors & Focus / 既出願の核となる技術基盤と焦点 |
+| :--- | :--- | :--- | :--- |
+| **RC-01** | **Room-Temperature Ferroelectric & Multiferroic Opto-Quantum Physics** | **常温強誘電・マルチフェロイック光量子物性工学** | `PAT1`, `PAT2`, `PAT5`: 4.1% $\text{La}^{3+}$-doped oxygen-vacancy pinning, dual-VCSEL/ITO standing-wave antinode $T_1/T_2$ control, and $\text{BiFeO}_3$ SAW/THz energy harvesting ($E_b$). |
+| **RC-02** | **16-Number Sedenion, Systolic & Physical-OS Architecture** | **16元数・シストリック・物理OSアーキテクチャ** | `PAT2`, `PAT3`, `PAT4`, `QPU6-ARK`: 1 GHz/500 MHz on-chip recursion, 16-register Sedenion datapath (`sedenion_reg`), Amplituhedron volume accumulation, 2-layer FeRAM 3-stage VCSEL scan (`1024Y`/`512Y`/`64Y`), and 1-cycle glitch-free Anti-Hazard clock freeze. |
+| **RC-03** | **Post-Quantum QuPUF, Distributed Ledger & Autonomous Economic Math** | **耐量子QuPUF・分散台帳・自律経済数理工学** | `QPU8-ARX`, `QPU9-ARX-C@I_Press`: 4-stage cascaded ARX 256-bit `QuPUF` / `PQC` signature (~50.03% avalanche), JPKI binding, 1024-ID ledger (`qpu_ci_press_wallet`), daily guardrails (`transaction_stop`), 10x reserve-leveraged dynamic UBI, and `Xcise` planetary harvest pools. |
+| **RC-04** | **Implantable Bio-Systems, Wearables & Geometric Cell-Fate Engineering** | **生体埋め込み・ウェアラブル・幾何学細胞運命工学** | `QPU7`, `QPU10-ARX500`: Duty-cycled SAW+THz quantum receive window (`SAW_PROP_CYCLES + THz_TOF_CYCLES`), 38.0 °C 1-clock shutoff, ferrofluid micro-cooling, 2-channel wearable relay, and `Polytope Bounds` (`Safe CiPS Window`) non-genomic reprogramming. |
+| **RC-05** | **Autonomous Distributed Mobility & Spacetime Network Engineering** | **自律分散モビリティ・空間時空ネットワーク工学** | `PAT2`, `PAT3`, `QPU9`, `QPU10`: Direct sensor-to-actuator feedback (`ANGEL`), optical-lattice-clock time synchronization, decentralized P2P coordination under latency/disruption, and thin human-web interface separation (`QPU-ARX500` network vs. UI terminal). |
+| **RC-06** | **Hybrid Emulation, Verification & Standardization Engineering** | **ハイブリッド検証・エミュレーション・標準化工学** | `PAT3`, `QPU8`, `QPU9`, `QPU10`: Standardized FPGA/4-bank URAM/`AXI4-Lite`/`Pmod` emulation, `Icarus Verilog` / `GTKWave` benchmarks, physical-vs.-emulated correlation metrics, and open conformance suites. |
+
+---
+
+## Phase 1: Physical-to-Logical Alignment & Formal Emulation Baseline
+## フェーズ1：物理・論理整合および形式エミュレーション基盤
+
+### English
+Consolidate existing RTL/FPGA verification baselines (`Icarus Verilog` / `GTKWave`, 500 MHz–1 GHz pipelines, 4-bank FeRAM emulation) while formalizing physical device models across **RC-01** through **RC-06**:
+* **RC-01:** Formalize coupled electromagnetic-magnetostrictive-optical cavity models for 4.1% oxygen-vacancy pinning in $\text{La}^{3+}$-doped PZT / $\text{La:HfO}_2$, dual-VCSEL/ITO standing-wave antinode alignment ($T_1/T_2$ Purcell modulation), and $\text{BiFeO}_3$ SAW/THz energy harvesting ($E_b$).
+  * **Milestone M1.1:** Validated multiphysics TCAD/optical-cavity simulation report quantifying vacancy pinning under $120^\circ$-phase dynamic fields and standing-wave $T_1/T_2$ tuning margins.
+* **RC-02:** Standardize the unified RTL core integrating the 16-register Sedenion datapath (`sedenion_reg`), single-cycle Amplituhedron volume accumulator, 2-layer $1024\times 1024$ FeRAM 3-stage VCSEL scan FSM (`1024Y`/`512Y`/`64Y`), and 1–2 ns glitch-free clock-freeze / Anti-Hazard Core (`AGORA` and non-alternativity checks).
+  * **Milestone M1.2:** Cycle-accurate RTL verification suite demonstrating deterministic 1 GHz/500 MHz pipeline closure, 1-cycle fault-injection clock gating, and physical-OS interrupt handling (`HALT`/`RESET`/`FLUSH`/`TO CRYSTAL-ARK`).
+* **RC-03:** Formalize cryptographic avalanche/entropy bounds and macroeconomic stability conditions for the 4-stage cascaded ARX engine (256-bit `QuPUF` / `PQC` signature, ~50.03% strict avalanche criterion), JPKI binding, 1024-ID ledger (`qpu_ci_press_wallet`), daily spend guardrails (`transaction_stop`), 10x reserve-leveraged UBI circulation, and `Xcise` planetary energy-harvest pools.
+  * **Milestone M1.3:** Cryptographic statistical test report and formal dynamical-systems stability proofs for 3-party, dual-host FX, and Earth–Mars `Xcise` economic loops.
+* **RC-04:** Model SAW acoustic propagation plus THz time-of-flight delay compensation (`SAW_PROP_CYCLES + THz_TOF_CYCLES`) for quantum receive windows, alongside twist-space simplex volume mapping and `Polytope Bounds` zero-masking (`Safe CiPS Window`) for non-genomic chemical reprogramming.
+  * **Milestone M1.4:** Coupled bio-electromagnetic/thermal model (38.0 °C failsafe threshold) and verified `QPU-ARK CORE` simulation benchmark for `CiPS` and direct-reprogramming trajectory extraction.
+* **RC-05:** Define sensor-to-actuator direct feedback topologies (`ANGEL` routing), optical-lattice-clock synchronization protocols, decentralized P2P coordination under high latency/link loss, and thin human-web interface separation (`QPU-ARX500` network vs. lightweight UI terminal).
+  * **Milestone M1.5:** Multi-node network simulation benchmark quantifying end-to-end latency, partition resilience, and lightweight UI offloading under intermittent space/terrestrial links.
+* **RC-06:** Establish a unified FPGA/URAM hardware emulation harness (4-bank parallel URAM, `AXI4-Lite` wrapper, `Pmod` fluctuation injection) with quantitative correlation metrics comparing LUT/URAM physical-effect emulation against analytical physical models.
+  * **Milestone M1.6:** Standardized FPGA/RTL benchmark harness and correlation specification bridging digital physical-emulation cores and physical device testbeds.
+
+### 日本語
+既存のRTL/FPGA検証ベースライン（`Icarus Verilog` / `GTKWave`、500 MHz〜1 GHzパイプライン、4バンクFeRAMエミュレーション）を統合しつつ、**RC-01**〜**RC-06**の物理デバイスモデルおよび数理仕様を確立します：
+* **RC-01：** $\text{La}^{3+}$ ドープPZT／$\text{La:HfO}_2$ における4.1%酸素空孔ピン留め、上下VCSEL/ITO定在波の腹への配置による $T_1/T_2$ Purcell変調、および $\text{BiFeO}_3$ SAW/THz発電（$E_b$）の連成電磁・磁歪・光共振モデルを定式化する。
+  * **マイルストーン M1.1：** $120^\circ$ 位相差動的電場下での空孔ピン留め安定性および定在波による $T_1/T_2$ 制御マージンを定量化したマルチフィジックスTCAD／光共振シミュレーションレポート。
+* **RC-02：** 16元数レジスタ（`sedenion_reg`）、ワンショット・アンプリチュードヘドロン体積アキュムレータ、2層 $1024\times 1024$ FeRAMの3段階VCSELスキャンFSM（`1024Y`/`512Y`/`64Y`）、および1〜2 nsグリッチフリー・クロックフリーズ／不可分防衛核（`AGORA`・非交代性チェック）を統合した標準RTLコアを策定する。
+  * **マイルストーン M1.2：** 1 GHz/500 MHzパイプライン収束、1クロック以内の故障注入クロックゲーティング、および物理OS割込（`HALT`/`RESET`/`FLUSH`/`TO CRYSTAL-ARK`）を実証するサイクル精度RTL検証スイート。
+* **RC-03：** 4段カスケードARX演算器（256ビット `QuPUF` / `PQC` 署名、厳格雪崩基準約50.03%）の暗号統計特性、JPKI連携、1024個人ID台帳（`qpu_ci_press_wallet`）、日次ガードレール（`transaction_stop`）、10倍準備金レバレッジ動的UBI循環、および `Xcise` 惑星間エネルギーハーベストプールの数理的安定条件を定式化する。
+  * **マイルストーン M1.3：** 暗号統計検証レポートと、3者間・2国間FX・地球—火星 `Xcise` 経済ループの力学系安定性証明。
+* **RC-04：** 量子受信窓のためのSAW音響伝搬＋THz飛行遅延補償（`SAW_PROP_CYCLES + THz_TOF_CYCLES`）と、非ゲノム・ケミカルリプログラミングのためのツイスター単体体積演算および `Polytope Bounds` ゼロマスク（`Safe CiPS Window`）をモデル化する。
+  * **マイルストーン M1.4：** 生体電磁気・熱連成モデル（38.0 ℃フェイルセーフ閾値）および `CiPS`／ダイレクト・リプログラミング最適経路導出に関する検証済み `QPU-ARK CORE` シミュレーションベンチマーク。
+* **RC-05：** センサ・アクチュエータ直結帰還トポロジ（`ANGEL` 配線）、光格子時計同期プロトコル、高遅延・通信断絶下でのP2P分散協調、および軽量ヒューマン・ウェブインタフェース分離（`QPU-ARX500` 網とUI端末の役割分離）を定義する。
+  * **マイルストーン M1.5：** 間欠的宇宙・地上リンク下におけるエンドツーエンド遅延、分断耐性、および軽量UIオフロード性能を定量化するマルチノード・ネットワークシミュレーションベンチマーク。
+* **RC-06：** 統合FPGA/URAMハードウェアエミュレーション基盤（4バンク並列URAM、`AXI4-Lite` ラッパー、`Pmod` 揺らぎ注入）を構築し、LUT/URAM物理現象エミュレーションと解析物理モデルの整合性を測る定量相関指標を確立する。
+  * **マイルストーン M1.6：** デジタル物理エミュレーションコアと実物性テストベッドを接続する標準化FPGA/RTLベンチマークハーネスおよび相関仕様書。
+
+---
+
+## Phase 2: Wafer-Level / Chiplet Prototypes & Closed-Loop Hardware Testbeds
+## フェーズ2：ウェハ／チップレット試作および閉ループ・ハードウェアテストベッド
+
+| Track / トラック | Target R&D / 対象領域 | Core Engineering Activity (EN) | コア・エンジニアリング活動（JA） | Key Milestone / 主要マイルストーン |
+| :--- | :--- | :--- | :--- | :--- |
+| **2A: VCSEL-FeRAM & SAW Test Vehicle** | **RC-01, RC-02, RC-06** | Fabricate $\text{La:HfO}_2$ / PZT FeRAM arrays with ITO electrodes and hybrid-bonded dual-VCSEL cavities; integrate $\text{BiFeO}_3$ IDT SAW transceivers on test wafers. | ITO電極付き $\text{La:HfO}_2$ / PZT FeRAMアレイとハイブリッド接合デュアルVCSELキャビティを試作し、テストウェハ上に $\text{BiFeO}_3$ IDT SAWトランシーバを集積する。 | **M2.1:** Experimental verification of room-temperature vacancy pinning stability, standing-wave $T_1/T_2$ tuning, and SAW/THz transduction. / 常温空孔ピン留め安定性、定在波 $T_1/T_2$ 制御、SAW/THz変換の実測検証。 |
+| **2B: SAGA-20 / QPU-ARX Silicon & 3D Chiplet** | **RC-02, RC-03, RC-06** | Tape out an ASIC/chiplet test vehicle (`SAGA-20` / `QPU-ARX500` core) integrating the 16-register Sedenion engine, 4-bank FeRAM, 4-stage ARX unit, and `qpu_ci_press_wallet`. | 16元数演算器、4バンクFeRAM、4段ARX演算器、および `qpu_ci_press_wallet` を統合したASIC/チップレット試作チップ（`SAGA-20` / `QPU-ARX500` コア）をテープアウトする。 | **M2.2:** Silicon measurement confirming $\le 1\text{ ms}$ single-shot 256-bit `QuPUF`/`PQC` generation, $\sim 12.5\text{ mW}$ edge power, and 1-cycle guardrail lockout. / $\le 1\text{ ms}$ ワンショット256bit `QuPUF`/`PQC` 生成、約12.5 mW省電力、1クロックガードレール遮断の実測確認。 |
+| **2C: Bio-Stent & CiPS Closed-Loop Bench** | **RC-04, RC-01, RC-02** | Build a benchtop stent-to-wearable 2-channel (`CH0`/`CH1`) SAW-THz link with ferrofluid micro-coil cooling; couple `QPU-ARK CORE` protocol outputs to wet-lab epigenetic assays. | 磁性流体マイクロコイル冷却を備えたステント—ウェアラブル間2チャネル（`CH0`/`CH1`）SAW-THzリンクを構築し、`QPU-ARK CORE` 出力をウェット実験のエピジェネティクス評価と連携させる。 | **M2.3:** Closed-loop demonstration of 14-cycle delay-compensated THz windowing, 2.0 ns glitch-free shutoff, and validated `CiPS` / direct-reprogramming schedules. / 14サイクル遅延補償THz受信窓、2.0 nsグリッチフリー遮断、および `CiPS`／ダイレクト・リプログラミング投与スケジュールの閉ループ実証。 |
+| **2D: Multi-Node DePIN & Planetary Ledger HIL** | **RC-03, RC-05, RC-06** | Link multiple FPGA/ASIC edge wallets, JPKI simulators, and `HOST` reserve/FX cores across simulated terrestrial and Earth–Mars latency links with lightweight UI terminals. | 模擬地上および地球—火星遅延リンクを介し、複数のFPGA/ASICエッジウォレット、JPKIシミュレータ、および `HOST` 準備金・FXコアと軽量UI端末を接続する。 | **M2.4:** Hardware-in-the-loop stress test validating zero double-spend settlement, emergency medical override gating, and real-time `Xcise` / UBI synchronization. / 二重使用防止決済、緊急医療例外ゲート、および `Xcise` / UBI リアルタイム同期を検証するHILストレステスト。 |
+
+---
+
+## Phase 3: Extreme-Environment Qualification, Clinical/Field Pilots & Audits
+## フェーズ3：極限環境認定、フィールド／前臨床パイロットおよび監査
+
+### English
+* **Space Radiation, EMI & Zero-Gravity Thermal Qualification (RC-01, RC-02, RC-04, RC-05):** Subject VCSEL-FeRAM chiplets, multiferroic SAW transceivers, and ferrofluid micro-channel cooling assemblies to heavy-ion/proton irradiation, EMP injection, and microgravity thermal testing.
+  * **Milestone M3.1:** Qualification report verifying bit-flip immunity, autonomous Anti-Hazard clock freeze/recovery under EMI pulses, and active magnetic-coil cooling below biological/Curie thresholds without moving parts.
+* **Pre-Clinical Bio-Safety & Wearable Relay Trials (RC-04, RC-03):** Evaluate biocompatibility, energy-budget ($E_b$) harvesting stability, 2-channel wearable relaying, and `Bio-Wallet Bridge` emergency medical auto-approval under simulated unconscious-patient triage scenarios.
+  * **Milestone M3.2:** Pre-clinical safety compliance package aligned with `IEC 60601` / `ISO 14971` hardware-interlock criteria and independent `CiPS` safety-window validation.
+* **Adversarial PQC/QuPUF Red-Teaming & Macroeconomic Governance Audit (RC-03, RC-05, RC-06):** Conduct physical probing/tamper-zeroization tests, replay/Sybil simulations, and extreme economic shock tests (FX volatility, energy-harvest dropouts, IP dispute bursts).
+  * **Milestone M3.3:** Independent security, privacy, and macroeconomic resilience audit certifying hardware zeroization and guardrail containment.
+
+### 日本語
+* **宇宙放射線・EMI・無重力熱認定（RC-01, RC-02, RC-04, RC-05）：** VCSEL-FeRAMチップレット、マルチフェロイックSAWトランシーバ、および磁性流体マイクロ流路冷却アセンブリに対し、重イオン／陽子照射、EMP注入、および無重力環境での熱試験を実施する。
+  * **マイルストーン M3.1：** ビット反転耐性、EMPパルス下での自律的不可分防衛核クロックフリーズ／復帰、および可動部なしの電磁コイル冷却による生体安全・キュリー温度以下維持を実証する認定レポート。
+* **前臨床生体安全性・ウェアラブル中継試験（RC-04, RC-03）：** 生体適合性、エネルギー予算（$E_b$）発電安定性、2チャネルウェアラブル中継、および意識不明患者トリアージ模擬下での `Bio-Wallet Bridge` 緊急医療自動承認を評価する。
+  * **マイルストーン M3.2：** `IEC 60601` / `ISO 14971` ハードウェアインターロック基準に準拠した前臨床安全性パッケージおよび独立した `CiPS` 安全窓検証。
+* **敵対的PQC/QuPUFレッドチーミングおよびマクロ経済ガバナンス監査（RC-03, RC-05, RC-06）：** 物理プロービング／改ざん時ゼロ化試験、リプレイ／シビル攻撃シミュレーション、および極端な経済ショック試験（為替変動、ハーベスト欠損、IP取引急増）を実施する。
+  * **マイルストーン M3.3：** ハードウェアゼロ化およびガードレール抑止力を認定する独立セキュリティ・プライバシー・マクロ経済耐性監査。
+
+---
+
+## Phase 4: Production Scaling, Foundry Transfer & Open Interoperability Standards
+## フェーズ4：量産スケーリング、ファウンドリ移管およびオープン相互運用標準化
+
+### English
+* **Mature-Node Foundry & 3D Hybrid-Bonding Scale-Up (RC-01, RC-02, RC-06):** Transfer $\text{La:HfO}_2$ / PZT FeRAM, VCSEL hybrid alignment, and $\text{BiFeO}_3$ SAW integration onto production CMOS/MEMS/FeRAM lines with wafer-level yield and `QuPUF` entropy screening.
+  * **Milestone M4.1:** Manufacturing Readiness Level (MRL) sign-off with target wafer yield, chiplet binning criteria, and automated optical/electrical test flows.
+* **C@I_Press / QPU-ARX500 Open Protocol & Conformance Suite (RC-03, RC-04, RC-05, RC-06):** Publish open specifications for the 16-register Sedenion ABI, `QuPUF`/`PQC` smart-contract bindings, `Bio-Wallet Bridge` safety flags, and lightweight human-web interface streams.
+  * **Milestone M4.2:** Version 1.0 open interoperability specification and conformance test suite enabling third-party hardware, medical, mobility, and space-infrastructure vendors to interoperate.
+
+### 日本語
+* **成熟ノード・ファウンドリ移管および3Dハイブリッド接合スケーリング（RC-01, RC-02, RC-06）：** $\text{La:HfO}_2$ / PZT FeRAM、VCSELハイブリッド位置合わせ、および $\text{BiFeO}_3$ SAW集積を量産CMOS/MEMS/FeRAMラインへ移管し、ウェハ歩留まりと `QuPUF` エントロピースクリーニングを確立する。
+  * **マイルストーン M4.1：** 目標ウェハ歩留まり、チップレット選別（ビニング）基準、および自動光学／電気試験フローを備えた製造準備度（MRL）承認。
+* **C@I_Press / QPU-ARX500 オープンプロトコルおよび適合性テストスイート（RC-03, RC-04, RC-05, RC-06）：** 16元数レジスタABI、`QuPUF`/`PQC` スマートコントラクト連携、`Bio-Wallet Bridge` 安全フラグ、および軽量ヒューマン・ウェブインタフェースストリームのオープン仕様を公開する。
+  * **マイルストーン M4.2：** サードパーティのハードウェア、医療、モビリティ、宇宙インフラ事業者が相互運用可能となるバージョン1.0のオープン相互運用仕様および適合性テストスイート。
+
+---
+
+## Cross-Phase & Cross-Domain Dependency Graph / フェーズ間・領域間依存関係図
+
+```mermaid
+flowchart LR
+    subgraph P1["Phase 1 / フェーズ1 (1-12M)"]
+        M1_1["M1.1: RC-01 TCAD & Cavity"]
+        M1_2["M1.2: RC-02 RTL & Phys-OS"]
+        M1_3["M1.3: RC-03 QuPUF/ARX & Econ"]
+        M1_4["M1.4: RC-04 SAW/THz & CiPS"]
+        M1_5["M1.5: RC-05 P2P & Sync"]
+        M1_6["M1.6: RC-06 FPGA/URAM Harness"]
+    end
+
+    subgraph P2["Phase 2 / フェーズ2 (13-24M)"]
+        M2_1["M2.1: Track 2A VCSEL-FeRAM/SAW"]
+        M2_2["M2.2: Track 2B SAGA-20/QPU-ARX Chip"]
+        M2_3["M2.3: Track 2C Bio-Stent & CiPS Bench"]
+        M2_4["M2.4: Track 2D DePIN & Xcise HIL"]
+    end
+
+    subgraph P3["Phase 3 / フェーズ3 (25-36M)"]
+        M3_1["M3.1: Space Rad/EMI & Zero-G Thermal"]
+        M3_2["M3.2: Pre-Clinical Bio & CiPS Safety"]
+        M3_3["M3.3: Red-Team & Econ Audit"]
+    end
+
+    subgraph P4["Phase 4 / フェーズ4 (37-48M+)"]
+        M4_1["M4.1: MRL & Foundry Scale-Up"]
+        M4_2["M4.2: v1.0 Open Spec & Conformance"]
+    end
+
+    M1_1 --> M2_1
+    M1_2 --> M2_1
+    M1_2 --> M2_2
+    M1_2 --> M2_3
+    M1_3 --> M2_2
+    M1_3 --> M2_4
+    M1_4 --> M2_1
+    M1_4 --> M2_3
+    M1_5 --> M2_4
+    M1_6 --> M2_1
+    M1_6 --> M2_2
+    M1_6 --> M2_4
+
+    M2_1 --> M3_1
+    M2_2 --> M3_1
+    M2_2 --> M3_3
+    M2_3 --> M3_1
+    M2_3 --> M3_2
+    M2_4 --> M3_3
+
+    M3_1 --> M4_1
+    M3_2 --> M4_2
+    M3_3 --> M4_2
+```
