@@ -382,7 +382,10 @@ An overview of a new generation of devices that eliminate the need for conventio
 A description of a device designed for creators, featuring a 1.5mm-thick translucent crystalline glass substrate layered with 3D waveguides and multiferroic thin films. It allows users to instantly transform intuitive sketches or mathematical formulas into holograms or music. Please refer to the source documentation for further details. [Figure 2] Crystal-Slate — Evolving from a "Consumption Screen" to an "Instrument of Creation"
 A 1.5mm battery-free, translucent crystal sheet featuring a 3D orthogonal waveguide mesh that transforms sketches and formulas into live 3D topologies. Please refer to the source documents for complete specifications.
 
-![[Figure 2] Crystal-Slate — Evolving from a "Consumption Screen" to an "Instrument of Creation"](Gemini_Generated_Image_94zr1i94zr1i94zr.jpeg)
+
+<img width="768" height="1365" alt="Gemini_Generated_Image_x00onex00onex00o" src="https://github.com/user-attachments/assets/d38a60e8-d579-4c5e-af1b-d74d9a7d9dd5" />
+<img width="1408" height="768" alt="Gemini_Generated_Image_t8j96pt8j96pt8j9" src="https://github.com/user-attachments/assets/f4c57f8c-4b65-4fb7-bb11-bd3d449c18bf" />
+
 
 ![Apple Silicon Replacement](Gemini_Generated_Image_z5u0pfz5u0pfz5u0.jpeg)
 
@@ -435,7 +438,10 @@ The design supports logic synthesis and timing verification using standard semic
 
 
 ## 🚗 Waymo (Google Gemini AI-MaaS) QPU Replacement & C@I_Press Arbitration Matrix
-![Waymo (Google Gemini AI-MaaS) QPU](Gemini_Generated_Image_m9tsp1m9tsp1m9ts.jpeg)
+
+<img width="1408" height="768" alt="Gemini_Generated_Image_axxyo8axxyo8axxy" src="https://github.com/user-attachments/assets/74928a07-2272-4cde-9ef8-b89efd5cdfb3" />
+
+
 This design matrix outlines the complete replacement of the autonomous driving AI (based on Google Gemini), in-vehicle ECUs (utilizing legacy μITRON/AUTOSAR environments), and cloud data center resources of Waymo—a MaaS subsidiary of Google—with our QPU lineup and the C@I_Press (Xcise) value-circulation system.
 
 Logic synthesis and timing verification can be performed without modification using existing semiconductor EDA tools (such as Synopsys Design Compiler or Vivado).
@@ -530,7 +536,11 @@ With the addition of circuit descriptions, KiCad data, and revised performance m
 
 ＊C@I_Press: Cyber ​​AI Predictive Response & Emotion Synthesis Synapse @ Quantum Processing Unison
 
-![Crystal-Ark: A Vision of a New World for a Planetary-Civilization-Scale OS](Crystal-Ark：宇宙文明OSの新世界.png) Crystal-Ark: A Vision of a New World for a Planetary-Civilization-Scale OS.png
+
+<img width="1376" height="768" alt="Gemini_Generated_Image_s58x13s58x13s58x" src="https://github.com/user-attachments/assets/502e5abe-6eb5-4ec7-988b-057bf0e152de" />
+
+
+
 
 ![The End of the Data Center Myth and the Dawn of "Planetary Warp": 22nd-Century Geometry Defined by OS-less AI and Anti-Gravity QPUs](rec/データセンター神話の終焉と「惑星ワープ」の幕開け：OSレスAIと反重力QPUが描き出す22世紀の幾何学.pdf) rec/The End of the Data Center Myth and the Dawn of "Planetary Warp": 22nd-Century Geometry Defined by OS-less AI and Anti-Gravity QPUs.pdf
 
@@ -667,7 +677,8 @@ ALL CASH (REPRESENTING TIME-DELAYED DEBT) IS DELETED. PERMANENT HARMONY IS NOW A
 - **Reference (Japanese)** : hhttps://link.amazon/B0ajVTdr4
 - **Reference (English)**: https://link.amazon/B010KDML4
 
-![Image of XaaS C＠I_Press](1784942023-mwUyFMn7ZgKPesQl5d4V2Oqz.webp)
+
+<img width="1407" height="768" alt="Gemini_Generated_Image_z98ueaz98ueaz98u" src="https://github.com/user-attachments/assets/0bd074f7-f04d-43c9-b01b-5c37e384b894" />
 
 ================================================================================
 
@@ -800,10 +811,9 @@ For inquiries regarding this project, proposals for collaborative research, or t
 
 ================================================================================
 
-![Image 1: A Unified Human Society of the Future](pic/1785627602-izsOMK4TkI8SYNQv5V0Pae1G.webp) pic/1785627602-izsOMK4TkI8SYNQv5V0Pae1G.webp
 
-![Image 2: A Unified Human Society of the Future](pic/1785627616-uyBlKrnShWs6NvO1gA9aETDX.webp) pic/1785627616-uyBlKrnShWs6NvO1gA9aETDX.webp
-
+<img width="1407" height="768" alt="Gemini_Generated_Image_ltn95dltn95dltn9" src="https://github.com/user-attachments/assets/97062b1a-039a-49d2-884f-484912239936" />
+<img width="1407" height="768" alt="Gemini_Generated_Image_61l18561l18561l1" src="https://github.com/user-attachments/assets/3b2a9ecb-14c0-4fe7-96bc-ff97c0d425be" />
 
 
 
@@ -930,7 +940,10 @@ This configuration file defines the parameters for physical implementation—spe
 ## 3. Form Factor Standard: "Cassette-Sized or Smaller—Smartphone-Sized"
 * Eliminates the need for all massive physical infrastructure, including heat sources, cooling systems, and external power supplies.
 * Dramatically shrinks the physical footprint of a data center to a scale ranging from a tiny, near-chip-sized unit to the size of a smartphone.
-* Allows for integration into virtually any environment—embedded within clothing fibers, residential walls, or edge devices like QPU-powered timepieces and eyewear—enabling them to function as ultra-high-performance, autonomous data centers. ![Chip-Sized DC](Gemini_Generated_Image_cbed5cbed5cbed5c.jpeg)
+* Allows for integration into virtually any environment—embedded within clothing fibers, residential walls, or edge devices like QPU-powered timepieces and eyewear—enabling them to function as ultra-high-performance, autonomous data centers. ![Chip-Sized DC]
+
+<img width="1408" height="768" alt="Gemini_Generated_Image_qrf42dqrf42dqrf4" src="https://github.com/user-attachments/assets/66537680-623b-4bff-93be-1ece50617e2c" />
+
 
 # [Governance Unification Clause] Physical Specifications for the "Crystal-Ark QPU" × "Crystal-Power" Integrated Ultra-Small Data Center (DC)
 
