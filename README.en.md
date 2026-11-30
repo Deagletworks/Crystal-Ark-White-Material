@@ -87,7 +87,9 @@ This repository serves as the genesis of a "civilizational platform," enabling d
 
 SAGA-20 (QPU-ARK) acts as the "heart (hardware standard)" of next-generation AI. Operating at 1 GHz, it achieves ultra-low latency—a level of performance physically unattainable by existing von Neumann or systolic-array architectures [cite: 10, 17, 18]. ### SAGA-20 QPU Basic Data Flow Schematic
 
-![SAGA-20 QPU Basic Data Flow Schematic](QPU_Data_Flow.jpg)
+
+<img width="1365" height="768" alt="Gemini_Generated_Image_qagn54qagn54qagn" src="https://github.com/user-attachments/assets/2090b375-831e-4e5c-83c3-363c86b0f695" />
+
 
 *   **QPU-ARK Processing Capability**: Capable of executing Transformer AI operations—comparable to those performed by GPUs—in a single clock cycle. This is achieved through a physical implementation (RTL) that translates the mathematical principles of astrophysics directly into hardware computational circuits [cite: 1, 17, 18].
 
