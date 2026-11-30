@@ -193,7 +193,9 @@ As quantum computing approaches **Q-Day** and autonomous edge systems (robotics,
 
 In light of the recent surge in major, state-level, or geopolitically motivated cyber incidents—such as critical infrastructure contamination, malicious command injection, and supply-chain-based threats—we are implementing a mandatory "Real-Time Automated Interception (Task-Kill)" patch at the highest governance tier of this QPU network.
 
-![Ransomware Defense](Ransomware_Defense_System.jpeg)
+
+<img width="1408" height="768" alt="Gemini_Generated_Image_88ddom88ddom88dd" src="https://github.com/user-attachments/assets/d4f225c8-a78f-44c9-9024-8a9d143d0b6e" />
+
 
 ### 🛡️ Deterministic "Automated Hazard Elimination" Logic (Latency < 1ns)
 * **Cross-AI Incident Verification (Gemini / Claude / ChatGPT):**
