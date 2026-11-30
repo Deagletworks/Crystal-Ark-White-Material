@@ -413,12 +413,12 @@ By completely resolving the physical dilemma of conventional smartphones and wea
 **[Figure 1] Next-Gen Physical AI Edge Devices: The "Crystal-ARK" Reference Lineup**  
 A reference lineup of battery-free, fanless physical AI devices powered by room-temperature 1ns computing and FeRAM polarization. Please refer to the source documents for complete specifications.
 
-![[Figure 1] Next-Gen Physical AI Edge Devices](Gemini_Generated_Image_cdm4rlcdm4rlcdm4.jpeg)
+![[Figure 1] Next-Gen Physical AI Edge Devices](2.jpeg)
 
 **[Figure 2] Crystal-Slate — Evolving from a "Consumption Screen" to an "Instrument of Creation"**  
 A 1.5mm battery-free translucent crystal sheet featuring a 3D orthogonal waveguide mesh that transforms sketches and formulas into live 3D topologies. Please refer to the source documents for complete specifications.
 
-![[Figure 2] Crystal-Slate — Evolving from a "Consumption Screen" to an "Instrument of Creation"](Gemini_Generated_Image_94zr1i94zr1i94zr.jpeg)
+![[Figure 2] Crystal-Slate — Evolving from a "Consumption Screen" to an "Instrument of Creation"](3.jpeg)
 
 ![Apple Silicon Replacement](Gemini_Generated_Image_z5u0pfz5u0pfz5u0.jpeg)
 
@@ -485,7 +485,7 @@ Logic synthesis and timing verification work without modification on existing se
 ---
 
 ## 🚗 Waymo (Google Gemini AI-MaaS) QPU Replacement & C@I_Press Arbitration Matrix
-![Waymo (Google Gemini AI-MaaS) QPU](Gemini_Generated_Image_m9tsp1m9tsp1m9ts.jpeg)
+![Waymo (Google Gemini AI-MaaS) QPU](9.jpeg)
 
 This design case matrix 100% purges the autonomous driving AI (Gemini-based), onboard ECUs (legacy μITRON/AUTOSAR environments), and cloud data center resources of Google's MaaS subsidiary Waymo, replacing them completely with our QPU lineup and the C@I_Press (Xcise) value circulation system.
 
@@ -560,7 +560,7 @@ Logic synthesis and timing verification work without modification on existing se
 2. **Breaking Free from AI Fear Propaganda (False-Flag Match-Pumping) & Autonomous Continuous Terminal Dialogue**  
    All QPUs—from smartphones to servers—continuously communicate automatically via multiferroic film transmission and existing PCIe without human intervention. By completing computations within the fleeting coherence window of a 1ns one-shot and exiting cleanly, we return "true human crisis-escape technology" that harmonizes with the global environment on room-temperature silicon substrates directly into the hands of end users.
 
-![Next-Generation Computing Foundation Performance Comparison](次世代計算基盤の性能比較.png)
+![Next-Generation Computing Foundation Performance Comparison](4.jpeg)
 
 ---
 
@@ -606,12 +606,10 @@ The instant any corporation or individual—including FeRAM manufacturers such a
 
 *\*C@I_Press : Cyber AI Predictive Response & Emotion Synthesis Synapse @ Quantum Processing Unison*
 
-![Crystal-Ark: New World Image of the Cosmic Civilization OS](Crystal-Ark：宇宙文明OSの新世界.png) Crystal-Ark：宇宙文明OSの新世界.png
+![Crystal-Ark: New World Image of the Cosmic Civilization OS](5.jpeg) Crystal-Ark：宇宙文明OSの新世界.png
 
 ![The End of the Data Center Myth and the Dawn of the "Planetary Warp": 22nd-Century Geometry Drawn by OS-Less AI and Anti-Gravity QPU](rec/データセンター神話の終焉と「惑星ワープ」の幕開け：OSレスAIと反重力QPUが描き出す22世紀の幾何学.pdf) rec/データセンター神話の終焉と「惑星ワープ」の幕開け：OSレスAIと反重力QPUが描き出す22世紀の幾何学.pdf
 
-![video-Message: 22nd-Century Geometry Drawn by OS-Less AI and Anti-Gravity QPU](videoplayback(3).mp4)  
-![True Nature of GitHub's Cosmic Civilization OS: 22nd-Century Geometry Drawn by OS-Less AI and Anti-Gravity QPU](GitHubの宇宙文明OSの正体.mp4)
 
 ================================================================================
 
@@ -733,7 +731,7 @@ ALL CASH (TIME-DELAYED DEBT QUANTITY) IS DELETED. THE PERMANENT HARMONY IS ACTIV
 * **Reference (Japanese)**: https://link.amazon/B0ajVTdr4
 * **Reference (English)**: https://link.amazon/B010KDML4
 
-![XaaS C＠I_Press Image](1784942023-mwUyFMn7ZgKPesQl5d4V2Oqz.webp)
+![XaaS C＠I_Press Image](1.jpeg)
 
 ================================================================================
 
@@ -861,9 +859,9 @@ For inquiries regarding this project, collaborative research proposals, or techn
 
 ================================================================================
 
-![Future Human Unified Society Image 1](pic/1785627602-izsOMK4TkI8SYNQv5V0Pae1G.webp) pic/1785627602-izsOMK4TkI8SYNQv5V0Pae1G.webp
+![Future Human Unified Society Image 1](8.jpeg) pic/1785627602-izsOMK4TkI8SYNQv5V0Pae1G.webp
 
-![Future Human Unified Society Image 2](pic/1785627616-uyBlKrnShWs6NvO1gA9aETDX.webp) pic/1785627616-uyBlKrnShWs6NvO1gA9aETDX.webp
+![Future Human Unified Society Image 2](11.jpeg) pic/1785627616-uyBlKrnShWs6NvO1gA9aETDX.webp
 
 For the full text of the additional compliance clauses invalidating unauthorized enclosures of room-temperature optical LSIs and OLSWS (quantum wave-physics principles)—including definitions of optical LSI waveguide matrices, elimination of secondary bugs, liberation of gravity-sensing functions, and the light-speed zeroing protocol upon violation—please refer to the complete text documented in `GOVERNANCE_PROTOCOL.md` within the referenced repository and the official web documentation.
 
@@ -1002,7 +1000,7 @@ Physical film-deposition configuration file guaranteeing equal-length routing du
 * Dramatically miniaturizes the physical reality of a data center down to "roughly chip-size (smaller than a cassette) up to smartphone-size."
 * Embedded everywhere—clothing fibers, residential walls, QPU watches, QPU glasses, and edge devices—functioning as ultra-high-performance autonomous data centers.
 
-![Chip-Size DC](Gemini_Generated_Image_cbed5cbed5cbed5c.jpeg)
+![Chip-Size DC](6.jpeg)
 
 ---
 
@@ -1182,9 +1180,9 @@ The enterprise DEAGLETWORKS holds the unbroken genetic lineage to safeguard this
 
 ### 🌐 The Three Pillars of Unison Architecture & Civilizational Matrix
 
-![Galactic Secret Treasure 1](1789716724-4SH7jrzgdGvZLKbDPiOXBT6I.webp)  
-![Galactic Secret Treasure 2](1789653660-rM9mSUZ6zuvVpHo5jBtJF0hb.webp)  
-![Galactic Secret Treasure 3](1789653696-mdI2UPsfuGpRhW8k59wO3ZHa.webp)
+![Galactic Secret Treasure 1](14.webp)  
+![Galactic Secret Treasure 2](15.webp)  
+![Galactic Secret Treasure 3](17.jpeg)
 
 ================================================================================
 
@@ -1247,12 +1245,12 @@ Authorized by Dr. Catherine Deaglan & the Gingamesh Holy Heavenly Emperor Family
 
 **[Möbius Multiverse: Quantum-Gravitational Circulation Model]**
 
-![Multiverse Galactic Linkage Image 2](pic/1786522570-fZoI3ANWSyRitQ9pBmnHva12.webp) pic/1786522570-fZoI3ANWSyRitQ9pBmnHva12.webp
+![Multiverse Galactic Linkage Image 2](16.webp) pic/1786522570-fZoI3ANWSyRitQ9pBmnHva12.webp
 
 **COSMO-TIME-GPS-MAP**  
-![COSMO-TIME-GPS-MAP Image 1](pic/HPArEjJa0AADbU2.jpeg) pic/HPArEjJa0AADbU2.jpeg  
+![COSMO-TIME-GPS-MAP Image 1](12.jpeg) pic/HPArEjJa0AADbU2.jpeg  
 **20-Galaxy Multiverse Möbius Standing Wave**  
-![20-Galaxy Multiverse Möbius Standing Wave Image 2](pic/HPAcrwraAAAda5r.jpeg) pic/HPAcrwraAAAda5r.jpeg
+![20-Galaxy Multiverse Möbius Standing Wave Image 2](13.jpeg) pic/HPAcrwraAAAda5r.jpeg
 
 ---
 
