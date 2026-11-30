@@ -376,14 +376,14 @@ We have completely resolved the physical dilemma inherent in conventional smartp
 3. **Seamless CPU-to-QPU Offloading (Integration with Existing Infrastructure)**: Allows existing, lightweight CPUs to focus exclusively on I/O tasks (such as display and communication), while offloading intensive AI computation and security functions to the QPU-ARK via plug-and-play integration. [Figure 1] Next-Generation Physical AI Edge Devices: The "Crystal-ARK" Reference Lineup
 An overview of a new generation of devices that eliminate the need for conventional lithium-ion batteries and cooling fans. These devices feature room-temperature 1-nanosecond physical computing cores and utilize FeRAM polarization for data retention. Please refer to the source documentation for further details.
 
-![[Figure 1] Next-Generation Physical AI Edge Devices](Gemini_Generated_Image_cdm4rlcdm4rlcdm4.jpeg)
+
+<img width="768" height="1365" alt="Gemini_Generated_Image_x00onex00onex00o" src="https://github.com/user-attachments/assets/d38a60e8-d579-4c5e-af1b-d74d9a7d9dd5" />
 
 [Figure 2] Crystal-Slate: Transforming "Consuming Devices" into "Creative Instruments"
 A description of a device designed for creators, featuring a 1.5mm-thick translucent crystalline glass substrate layered with 3D waveguides and multiferroic thin films. It allows users to instantly transform intuitive sketches or mathematical formulas into holograms or music. Please refer to the source documentation for further details. [Figure 2] Crystal-Slate — Evolving from a "Consumption Screen" to an "Instrument of Creation"
 A 1.5mm battery-free, translucent crystal sheet featuring a 3D orthogonal waveguide mesh that transforms sketches and formulas into live 3D topologies. Please refer to the source documents for complete specifications.
 
 
-<img width="768" height="1365" alt="Gemini_Generated_Image_x00onex00onex00o" src="https://github.com/user-attachments/assets/d38a60e8-d579-4c5e-af1b-d74d9a7d9dd5" />
 <img width="1408" height="768" alt="Gemini_Generated_Image_t8j96pt8j96pt8j9" src="https://github.com/user-attachments/assets/f4c57f8c-4b65-4fb7-bb11-bd3d449c18bf" />
 
 
