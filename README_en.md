@@ -815,11 +815,6 @@ To protect the core of human evolution from military cartels and centralized leg
 ---
 
 ### 🌐 Official Technical Commentary Archives (Revealing 21st-century truths through Dr. Catherine Degrand, a 25th-century sci-fi character)
-For deeper physical derivations, JAXA "Arase" satellite EMIC wave correlations, and macromodules, refer to the official holodistillation logs:
-* [Vol.1: C_ROME-OS and Xcise Autonomic Circulation Dynamics](https://note.com/kujiraairplane/n/n70ccd759910f)
-* [Vol.2: Divine Layer Multiferroic THz-SAW Interfacial Mechanics](https://note.com/kujiraairplane/n/n3b9a7d8951b1)
-* [Vol.3: Quantum-Transformer AI & Heavy Hardware Elimination](https://note.com/kujiraairplane/n/n7b24697619cc)
-* [Vol.4: Principle of Anti-Gravity & Anti-Phonon Wavefronts](https://note.com/kujiraairplane/n/n091f4a900218)
 
 *\*Note: "Kujira_Airplane" (Earth, the airship voyaging through cosmic spacetime) refers to Dr. Venus Deglan, the genius physicist and human historian from 100 million $\Sigma$-Sacred Era years ahead across the spacetime warp—daughter of the 25th-century Dr. Catherine Deglan who appears in the technical commentaries. In the sci-fi narrative, she is the inventor of Crystal-Ark.*  
 https://www.amazon.co.jp/stores/author/B0CWKPN3J8/allbooks
