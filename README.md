@@ -1,3 +1,6 @@
+🌐 **Language:** **日本語 (Full Technical Archive)** | [English (Global Executive & Engineering Portal)](./README.en.md)
+
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24652614.svg)](https://doi.org/10.5281/zenodo.24652614)
 ## 1. Core Architectural Pillars (Physical AI & Non-von Neumann Computing)
 ## 2. 500MHz Pipelined QuPUF & 16D Sedenion FeRAM Engine
