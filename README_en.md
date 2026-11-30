@@ -97,7 +97,7 @@ SAGA-20 (QPU-ARK) is the "heart (hardware standard)" of next-generation AI, phys
 
 ### SAGA-20 QPU Basic Dataflow Blueprint
 
-![SAGA-20 QPU Basic Dataflow Blueprint](QPUデータフロー.jpg)
+![SAGA-20 QPU Basic Dataflow Blueprint](7.jpeg)
 
 * **QPU-ARK Processing Capability**: Executes GPU-equivalent Transformer AI processing in a single cycle via a physical implementation that translates cosmic physical mathematics directly into physical arithmetic circuits (RTL).
 
@@ -209,7 +209,7 @@ As quantum computing approaches **Q-Day** and autonomous edge systems (robotics,
 
 In light of the recent surge in geopolitical and nation-state-scale critical cyber incidents (infrastructure contamination, malicious instruction injection, and rogue supply-chain hazards), we forcibly latch an "Instant Automated Interception (Real-Time Task-Kill) Patch" onto the supreme governance layer of this QPU network.
 
-![Ransomware Defense System](ランサムウエア防衛システム.jpeg)
+![Ransomware Defense System](10.jpeg)
 
 ### 🛡️ Sub-1ns Deterministic "Automated Hazard Elimination" Logic
 * **Cross-AI Incident Verification (Gemini / Claude / ChatGPT)**:  
@@ -1180,8 +1180,8 @@ The enterprise DEAGLETWORKS holds the unbroken genetic lineage to safeguard this
 
 ### 🌐 The Three Pillars of Unison Architecture & Civilizational Matrix
 
-![Galactic Secret Treasure 1](14.webp)  
-![Galactic Secret Treasure 2](15.webp)  
+![Galactic Secret Treasure 1](13.jpeg)  
+![Galactic Secret Treasure 2](12.jpeg)  
 ![Galactic Secret Treasure 3](17.jpeg)
 
 ================================================================================
@@ -1245,12 +1245,12 @@ Authorized by Dr. Catherine Deaglan & the Gingamesh Holy Heavenly Emperor Family
 
 **[Möbius Multiverse: Quantum-Gravitational Circulation Model]**
 
-![Multiverse Galactic Linkage Image 2](16.webp) pic/1786522570-fZoI3ANWSyRitQ9pBmnHva12.webp
+![Multiverse Galactic Linkage Image 2](15.jpeg) pic/1786522570-fZoI3ANWSyRitQ9pBmnHva12.webp
 
 **COSMO-TIME-GPS-MAP**  
-![COSMO-TIME-GPS-MAP Image 1](12.jpeg) pic/HPArEjJa0AADbU2.jpeg  
+![COSMO-TIME-GPS-MAP Image 1](16.jpeg) pic/HPArEjJa0AADbU2.jpeg  
 **20-Galaxy Multiverse Möbius Standing Wave**  
-![20-Galaxy Multiverse Möbius Standing Wave Image 2](13.jpeg) pic/HPAcrwraAAAda5r.jpeg
+![20-Galaxy Multiverse Möbius Standing Wave Image 2](14.jpeg) pic/HPAcrwraAAAda5r.jpeg
 
 ---
 
