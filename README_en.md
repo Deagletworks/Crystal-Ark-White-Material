@@ -996,6 +996,7 @@ Physical film-deposition configuration file guaranteeing equal-length routing du
 * Embedded everywhere—clothing fibers, residential walls, QPU watches, QPU glasses, and edge devices—functioning as ultra-high-performance autonomous data centers.
 
 ![Chip-Size DC](6.jpeg)
+<img width="1376" height="768" alt="２０E" src="https://github.com/user-attachments/assets/074fbcc0-0a17-4db0-8353-527156c945dd" />
 
 ---
 
