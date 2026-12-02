@@ -1040,8 +1040,8 @@ cp /path/to/qpu_1mbit_ultimate_unified_core.v designs/qpu_ultimate_core/src/
 * データセンターの物理的実体を「カセットサイズ以下の小さなほぼCHIPサイズ〜スマホ・サイズ」へと劇的に極小化。
 * あらゆる場所（衣服の繊維、住宅の壁面、QPU時計、QPUグラス等のエッジ）に埋め込まれ、超高性能な自律型DCとして機能する。
 
-  
 ![Chip -Size-DC](Gemini_Generated_Image_cbed5cbed5cbed5c.jpeg)
+<img width="1280" height="714" alt="image" src="https://github.com/user-attachments/assets/808c61c9-0e48-4c3b-984a-8cd793b019e5" />
 
 # 【ガバナンス大統一条項】『Crystal-Ark QPU』✕『Crystal-Power』統合型極小データセンター（DC）物理仕様
 
