@@ -4,49 +4,50 @@
 
 # Crystal-Ark-White-Material
 
-## Executive Summary（エグゼクティブサマリー）
+## Executive Summary（エグゼクティブサマリー）— **Crystal-Zero**
 
 ### 日本語
-**Crystal-Ark-White-Material** は、次世代エッジ・デバイスにおける「決定論的I/O制御・状態計測・トレーサビリティ」を検証するための参照仕様および評価パッケージ群です。本リポジトリでは、Xilinx Artix-7（`xc7a35tcpg236-1` 準拠想定）をターゲットに Vivado 2026.1 で生成・回帰検証された評価用ラッパ（`fpga_io_wrapper`）を核として、**決済／ID・ビッグテック（AIエッジ／クラウド）・MaaS（モビリティ）**の3領域に共通するハードウェア評価基盤を提供します。
+**Crystal-Zero**（`Crystal-Ark-White-Material` 系統）は、次世代エッジ・デバイスにおける「ゼロドリフト／ゼロエクスポージャー（非開示・状態ロック・監査証跡）」を扱う参照仕様および評価フレームワークです。Xilinx Artix-7（`xc7a35tcpg236-1` 準拠想定）をターゲットに Vivado 2026.1 で回帰検証されたラッパ（`fpga_io_wrapper`）を起点とし、**決済／ID・ビッグテック（AIエッジ／クラウド）・MaaS（モビリティ）**に共通する境界設計の輪郭を示します。
 
 #### 共通の検証基盤（Sign-Off & Traceability）
 * **回帰検証ゲート通過**：Vivado 2026.1 XSim において `PASS=6 FAIL=0`（`TX=2 / FEE=25 / BANK=1`、`SPI=8eafe995000000010000000f40010001`）を確認済み。
-* **堅牢なプロトコル・安全制御**：APDUステータス応答（`Lc=17` での `67 00`、`20/2A/CA/CC` での `90 00`）およびハザード信号入力時（`hazard_in_n=0`）の課金・カウンタ更新抑止を検証済み。
-* **再現性とIP保護の両立**：RTLソースコードおよびテストベンチを非公開としたまま、ビットストリーム（`.bit`）と識別ハッシュ（`SW_CRC` / `SW_HDR_SHA256`）による評価配布・相互確認・合意書テンプレートを標準化しています。
+* **堅牢なプロトコル・安全制御**：APDUステータス応答（`Lc=17` での `67 00`、`20/2A/CA/CC` での `90 00`）およびハザード信号入力時（`hazard_in_n=0`）の課金・カウンタ更新抑止（TOCTOU／状態ドリフト抑止）を検証済み。
+* **非開示前提の運用**：RTLソースコード、テストベンチ、および評価用ビットストリーム（`.bit`）は原則として公開・社外配布せず、識別ハッシュ（`SW_CRC` / `SW_HDR_SHA256`）と合意・監査テンプレート（NDA・出荷数量連動課金ベース）を軸に扱います。
 
 #### 3領域向け評価プロファイル
 1. **決済・ID・スマートカードエッジ**
-   * APDUコマンド処理、ステータスワード検証、取引／手数料カウンタの分離計測をそのまま実機評価へ接続できる中核ユースケース。
+   * APDUコマンド処理、ステータスワード検証、取引／手数料カウンタの分離計測を検証起点とする中核ユースケース。
 2. **ビッグテック（クラウド／AIエッジ・ハードウェア部門）**
-   * 再現可能なシミュレーション証跡・ハッシュ整合によるサプライチェーン検証モデルと、RTL非開示でのPoC（概念実証）評価フローを提供。
+   * 高性能AIとTOCTOU防衛の接点における、検証ログ・ハッシュ整合とバイナリ非開示前提の協議フロー。
 3. **MaaS・モビリティ（車載ECU／V2X・テレメトリ周辺）**
-   * ハザード抑止によるフェイルセーフ志向の状態保持、ビルドメタデータに基づくトレーサビリティを評価するための参照アーキテクチャ。
+   * ハザード抑止によるフェイルセーフ志向の状態保持と、ビルドメタデータに基づくトレーサビリティの参照モデル。
 
 #### 公開範囲および免責事項
-* 本リポジトリに収録される仕様・ドキュメント・評価プロファイルは**研究開発および技術評価（PoC）を目的とした参照資料**です。
-* 評価用ビットストリームは「現状有姿（AS-IS）」で提供され、特定企業・プログラムとの提携や、量産環境・車載機能安全規格（ISO 26262等）への適合・認証を保証するものではありません。量産適用や暗号化IP提供・個別署名対応については、別途合意・監査・本契約が必要です。
+* 本リポジトリは研究開発および技術概要の共有を目的とした参照資料であり、特定企業・プログラムとの提携や、量産環境・車載機能安全規格（ISO 26262等）への適合・認証を保証するものではありません。
+* 実機評価の可否、暗号化／署名対応、出荷数量連動ライセンス等の条件は、個別NDAおよび本契約により定めます。
 
 ---
 
 ### English
-**Crystal-Ark-White-Material** is a collection of reference specifications and evaluation packages designed to validate **deterministic I/O control, state metering, and build traceability** for next-generation edge devices. Centered on an evaluation wrapper (`fpga_io_wrapper`) generated and regression-verified in Vivado 2026.1 for Xilinx Artix-7 (`xc7a35tcpg236-1`), this repository provides a shared hardware evaluation baseline across three domains: **Payments & ID, Big Tech (AI Edge / Cloud), and MaaS (Mobility)**.
+**Crystal-Zero** (within the `Crystal-Ark-White-Material` lineage) is a reference specification and evaluation framework for **zero-drift, zero-exposure boundary control**—covering state locking, TOCTOU mitigation, and audit traceability—for next-generation edge devices. Anchored by a Vivado 2026.1 regression-verified wrapper (`fpga_io_wrapper`, targeting Xilinx Artix-7 `xc7a35tcpg236-1` by convention), it outlines a shared boundary baseline across **Payments & ID, Big Tech (AI Edge / Cloud), and MaaS (Mobility)**.
 
 #### Shared Verification Baseline (Sign-Off & Traceability)
 * **Regression Gate Verified**: Passed Vivado 2026.1 XSim regression with `PASS=6 FAIL=0` (`TX=2 / FEE=25 / BANK=1`, `SPI=8eafe995000000010000000f40010001`).
-* **Protocol & Safety Controls**: Verified APDU status words (`67 00` on `Lc=17`, `90 00` on `20/2A/CA/CC`) and counter/billing suppression during hazard assertion (`hazard_in_n=0`).
-* **Reproducibility with IP Protection**: Standardizes bitstream (`.bit`) delivery, identification hashes (`SW_CRC` / `SW_HDR_SHA256`), mutual acknowledgment, and evaluation agreement templates while keeping RTL source code and testbenches undisclosed.
+* **Protocol & Safety Controls**: Verified APDU status words (`67 00` on `Lc=17`, `90 00` on `20/2A/CA/CC`) and counter/billing lock during hazard assertion (`hazard_in_n=0`).
+* **Non-Disclosure by Default**: RTL source code, testbenches, and evaluation bitstreams (`.bit`) are generally withheld from public or external distribution; engagements center on reference hashes (`SW_CRC` / `SW_HDR_SHA256`), mutual acknowledgment, and NDA/unit-royalty licensing templates.
 
 #### Target Evaluation Profiles
 1. **Payments, ID & Smart Card Edge**
-   * Core use case directly connecting APDU command handling, status-word verification, and isolated transaction/fee metering to board-level evaluation.
+   * Core reference case connecting APDU command handling, status-word checks, and isolated transaction/fee metering.
 2. **Big Tech (Cloud / AI Edge Hardware Teams)**
-   * Provides a supply-chain verification model backed by reproducible simulation logs and hash integrity, alongside an RTL-undisclosed PoC evaluation workflow.
+   * Framing for high-performance AI and TOCTOU defense using reproducible verification evidence and binary-withheld negotiation workflows.
 3. **MaaS & Mobility (Automotive ECU / V2X / Telemetry)**
-   * Reference architecture for evaluating fail-safe-oriented state retention under hazard blocking and build-metadata-driven traceability.
+   * Reference model for fail-safe-oriented state retention under hazard blocking and build-metadata traceability.
 
 #### Scope & Disclaimer
-* The specifications, documentation, and evaluation profiles in this repository are **reference materials intended solely for R&D and technical evaluation (PoC)**.
-* Evaluation bitstreams are provided **"AS-IS"** without warranty, and do not imply partnership or endorsement by any specific company or program, nor certification or compliance with mass-production or automotive functional safety standards (e.g., ISO 26262). Production deployment, encrypted IP delivery, or custom signing requires a separate agreement, audit, and commercial license.
+* Materials in this repository are provided for R&D and high-level reference only, and do not imply partnership or endorsement by any organization, nor compliance or certification under mass-production or automotive functional safety standards (e.g., ISO 26262).
+* Any evaluation access, cryptographic/signing handling, or unit-based licensing terms are governed strictly by separate NDA and definitive agreements.
+
 
 
 
