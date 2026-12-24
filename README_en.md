@@ -185,7 +185,8 @@ Neither national borders nor exclusive intellectual property barriers exist here
    * Instantaneously detects signs of unauthorized entropy changes or bulk rewriting at the hardware layer (`anomaly_trigger`). Implements an "inviolable shield" that immediately locks down the system and safely restores it through automated recovery.
 3. **Fortification of National/Administrative Infrastructure & Physically Secure Payments (WALLET@Xcise)**
    * By equipping public ID systems (such as My Number IC chip infrastructures) and payment networks with this QPU as standard, the fear of cyberattacks and data breaches is completely eradicated at the level of physical law.
-<img width="1344" height="756" alt="Gemini_Generated_Image_32fd24a27d370844" src="https://github.com/user-attachments/assets/761557e7-d8fc-4fb1-84b5-754e6b03ac01" />
+
+<img width="1344" height="756" alt="Gemini_Generated_Image (1)" src="https://github.com/user-attachments/assets/ad9dab9c-130d-4c11-b5b0-84361edc2fd5" />
 
 ---
 
