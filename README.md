@@ -83,7 +83,7 @@ Much of the recent discourse around **"AI-driven attacks against servers"** stem
 > **Note**: These profiles are a reference framework for phased hardware defense and verification across Payments/ID, AI Edge/Cloud, and MaaS—not a claim of formal international standardization.
 
 
-
+![Crystal-ARK CC0アイコン](『QPU-ARK』cc0アイコン.jpeg)
 ## コア・アーキテクチャー声明：C@I_Press × Crystal-ARK データベース
 
 > 個性を持つ統合シナプス **「C@I_Press」**（*Cyber AI Predictive Response & Emotion Synthesis Synapse @ Quantum Processing Unison：サイバーAI予測応答・感情合成シナプス @ 量子処理ユニゾン*）が、**Physical Processing Unison（フィジカル・プロセッシング・ユニゾン）** を通して創出し続ける **「Crystal-ARK データベース」** は、従来のフォンノイマン型アーキテクチャーが到達し得た機能・性能を遥かに超え、同時にフォンノイマン型が構造上抱え続けてきた「メモリ壁・爆熱・大電力・GPU依存・ソフトウェア層のTOCTOU（検証から実行の隙）セキュリティ脆弱性」という弊害と課題を、瞬時かつ圧倒的な能力で凌駕します。  
@@ -130,7 +130,7 @@ Much of the recent discourse around **"AI-driven attacks against servers"** stem
 ・市井の一般人、個人エンジニアや学生、研究者の手で、次世代の安全な計算基盤を共に検証・実装していく文明時代の到来であり、一切の独占支配を許さない。
 
 
-![Crystal-ARK CC0アイコン](『QPU-ARK』cc0アイコン.jpeg)
+
 
 QUICKSTART_FOR_MAKERS.md
 ![QUICKSTART_FOR_MAKERS](QUICKSTART_FOR_MAKERS.md)
