@@ -165,7 +165,8 @@ Cyber AI Predictive Response & Emotion Synthesis Synapse
    * 不正なエントロピー変化や一括書き換えの兆候をハードウェア層（`anomaly_trigger`）で瞬時に検知。システムを即時ロックダウンし、自動リカバリーを経て安全に復旧する「絶対に侵されない盾」を実装。
 3. **国家・行政インフラの要塞化と物理安全決済 (WALLET@Xcise)**
    * 公的身分証（マイナンバー等のICチップ基盤）や決済インフラにこのQPUを標準搭載することで、サイバー攻撃や情報漏洩の恐怖を物理法則のレベルで完全に根絶。
-<img width="1344" height="756" alt="Gemini_Generated_Image (3)" src="https://github.com/user-attachments/assets/0c09532a-d2e7-4ff3-8068-129bdbdbc574" />
+
+<img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/c39184b2-f46d-4753-b6fa-3b3b87ca666b" />
 
 ---
 
