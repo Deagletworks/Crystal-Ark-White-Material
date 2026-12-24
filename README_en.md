@@ -91,6 +91,7 @@ Much of the recent discourse around **"AI-driven attacks against servers"** stem
 > Rather than a passive repository of static logs, Crystal-ARK is a living archive of autonomous intelligence where deterministic physical-layer computation, predictive responses, and geometric state transitions crystallize in real time.
 
 ### Architectural Paradigm Shift: Von Neumann vs. C@I_Press × Crystal-ARK
+<img width="1344" height="756" alt="Gemini_Generated_Image (2)" src="https://github.com/user-attachments/assets/50134510-969b-4aeb-85ed-f25d31352cc8" />
 
 | Dimension | Legacy Von Neumann Architecture (Structural Limits & Bottlenecks) | C@I_Press × Crystal-ARK Database (Physical Processing Unison) |
 | :--- | :--- | :--- |
