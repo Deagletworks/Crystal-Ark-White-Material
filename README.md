@@ -15,7 +15,7 @@
 * **回帰検証ゲート通過**：Vivado 2026.1 XSim において `PASS=6 FAIL=0`（`TX=2 / FEE=25 / BANK=1`、`SPI=8eafe995000000010000000f40010001`）を確認済み。
 * **堅牢なプロトコル・安全制御**：APDUステータス応答（`Lc=17` での `67 00`、`20/2A/CA/CC` での `90 00`）およびハザード信号入力時（`hazard_in_n=0`）の課金・カウンタ更新抑止（TOCTOU／状態ドリフト抑止）を検証済み。
 * **非開示前提の運用**：RTLソースコード、テストベンチ、および評価用ビットストリーム（`.bit`）は原則として公開・社外配布せず、識別ハッシュ（`SW_CRC` / `SW_HDR_SHA256`）と合意・監査テンプレート（NDA・出荷数量連動課金ベース）を軸に扱います。
-<img width="1344" height="756" alt="Gemini_Generated_Image_b98d3442fb4407c9" src="https://github.com/user-attachments/assets/b06d2838-23ae-49b6-aa69-269b7f459aff" />
+
 
 #### 3領域向け評価プロファイル
 1. **決済・ID・スマートカードエッジ**
@@ -65,7 +65,7 @@
 | **Low-Window** | 1μs 〜 1ms 帯 | OS・ソフト層・通常のAPDU応答（SW1/SW2協調） | 手順の整合性は確認できるが、OS侵害や高速な差し替え（TOCTOU）への介入が遅れやすい |
 | **Mid-Window** | 10ns 〜 1μs 帯 | バス・ラッパ・ハードウェア境界での制御 | 異常コマンドの波及を絞り込む中間防衛層（同期段・測定点の定義を伴う） |
 | **Zero-Window** | 1 clock 以内（※基準周波数明記） | ゲート／レジスタ境界での即時状態ロック（例：`hazard_in_n=0` 時の更新抑止） | 検証と実行のズレ（状態ドリフト）を最小化し、「更新されないこと」をハードウェア側で担保 |
-
+<img width="1344" height="756" alt="Gemini_Generated_Image_b98d3442fb4407c9" src="https://github.com/user-attachments/assets/b06d2838-23ae-49b6-aa69-269b7f459aff" />
 > **位置づけ**：本プロファイルは公的な国際規格を名乗るものではなく、決済・ID・AIエッジ／クラウド・MaaS領域における段階的な防衛設計と検証のための参照フレームワークです。
 
 ---
@@ -80,7 +80,7 @@ Much of the recent discourse around **"AI-driven attacks against servers"** stem
 | **Low-Window** | 1 μs – 1 ms | OS, software layer, standard APDU (SW1/SW2) | Confirms procedural validity, but reacts too slowly to OS compromise or high-speed TOCTOU races |
 | **Mid-Window** | 10 ns – 1 μs | Bus, wrapper, and hardware interface boundary | Contains abnormal command propagation at the interface (requires defined sync stages and probe points) |
 | **Zero-Window** | Within 1 clock (*w/ ref. freq.*) | Gate / register boundary immediate state lock (e.g., update suppression on `hazard_in_n=0`) | Minimizes state drift and enforces hardware-level non-update guarantees under fault/hazard conditions |
-
+<img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/0a01f935-f98d-47c5-a69c-70c666c4eb57" />
 > **Note**: These profiles are a reference framework for phased hardware defense and verification across Payments/ID, AI Edge/Cloud, and MaaS—not a claim of formal international standardization.
 
 
