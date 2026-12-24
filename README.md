@@ -91,6 +91,7 @@ Much of the recent discourse around **"AI-driven attacks against servers"** stem
 > それは単なる静的ログの受動的な倉庫ではなく、物理層で確定した予測応答と幾何学的な状態遷移の成果がリアルタイムに結晶化した、次世代の自律知性アーカイブです。
 
 ### アーキテクチャーのパラダイムシフト：従来型フォンノイマン vs. C@I_Press × Crystal-ARK
+<img width="1344" height="756" alt="Gemini_Generated_Image (1)" src="https://github.com/user-attachments/assets/faab71b0-8a3c-4361-bd0e-6b87aec55422" />
 
 | 比較領域 | 従来のフォンノイマン型アーキテクチャー（構造的限界と弊害） | C@I_Press × Crystal-ARK データベース（Physical Processing Unison） |
 | :--- | :--- | :--- |
