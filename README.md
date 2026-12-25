@@ -1,3 +1,6 @@
+<img width="1349" height="736" alt="Gemini_Generated_Image (2)" src="https://github.com/user-attachments/assets/a301f76e-4f95-4b72-8f76-487f5e150fbd" />
+
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961699.svg)](https://doi.org/10.5281/zenodo.24961699)
 
 🌐 **Language:** **日本語 (Full Technical Archive)** | [English (Global Executive & Engineering Portal)](./README_en.md)
