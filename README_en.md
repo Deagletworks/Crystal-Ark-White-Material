@@ -1,3 +1,4 @@
+（CRYSTAL-ARK™ powered by C@I_Press / Deagletworks © Asset of Humanity）
 <img width="1349" height="736" alt="Gemini_Generated_Image (2)" src="https://github.com/user-attachments/assets/d3793ecd-422b-4330-9727-310b5588627d" />
 
 
